@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleyxz Twixtor - Premium Hub</title>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <style>
+        body {
+            background-color: #0b0b0f; color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0;
+        }
+        header {
+            text-align: center; padding: 50px 20px;
+            background: linear-gradient(180deg, #151520 0%, #0b0b0f 100%);
+            border-bottom: 2px solid #e90052;
+            box-shadow: 0 0 25px rgba(233, 0, 82, 0.3);
+        }
+        header h1 {
+            margin: 0; font-size: 3.5em; text-transform: uppercase;
+            letter-spacing: 4px; color: #fff;
+            text-shadow: 0 0 10px #e90052, 0 0 20px #e90052;
+        }
+        header p { color: #a0a0b0; margin-top: 10px; font-size: 1.2em; letter-spacing: 2px; }
+        
+        .gallery {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 35px; padding: 50px; max-width: 1300px; margin: 0 auto;
+        }
+        .video-card {
+            background: #181824; border-radius: 16px; overflow: hidden;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.6); transition: all 0.4s ease;
+            border: 1px solid #2a2a3d; position: relative;
+        }
+        .video-card:hover {
+            transform: translateY(-12px); box-shadow: 0 20px 40px rgba(233, 0, 82, 0.4);
+            border-color: #e90052;
+        }
+        .miniatura {
+            width: 100%; height: 200px; object-fit: cover;
+            border-bottom: 2px solid #2a2a3d; display: block;
+        }
+        .video-info { padding: 20px; text-align: center; }
+        .video-title { font-size: 1.2em; font-weight: bold; color: #f0f0f0; margin-bottom: 15px; }
+        
+        .btn-descargar {
+            display: inline-block; padding: 10px 25px;
+            background: #e90052; color: #fff; text-decoration: none;
+            border-radius: 8px; font-weight: bold; text-transform: uppercase;
+            letter-spacing: 1px; transition: 0.3s;
+        }
+        .btn-descargar:hover { background: #ff1a6b; box-shadow: 0 0 15px rgba(233, 0, 82, 0.6); }
+        
+        footer {
+            text-align: center; padding: 40px; margin-top: 60px;
+            border-top: 1px solid #1a1a24; background: #0b0b0f;
+        }
+        .copyright { color: #e90052; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; }
+        .loader { text-align: center; grid-column: 1 / -1; color: #e90052; font-size: 1.5em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aleyxz Twixtor</h1>
+        <p>Interpolación de Alta Calidad</p>
+    </header>
+    
+    <div class="gallery" id="galeria">
+        <div class="loader">Cargando Twixtors súper chingones...</div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 <span class="copyright">aleyxz twixtor</span>. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
